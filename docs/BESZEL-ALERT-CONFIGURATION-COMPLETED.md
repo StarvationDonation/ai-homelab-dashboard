@@ -44,7 +44,7 @@ All 4 fleet nodes have been configured with identical alert conditions:
 ### Webhook Details
 - **Webhook ID**: `1579999080132911227`
 - **Webhook URL**: `https://discord.com/api/webhooks/1579999080132911227/aM3pycGV2e_niF2HbriNMxlPG_8HDFJFkIqX0cwGmcDPZrYtVkAqdcLYuxSSlDRwzABC`
-- **Beszel Format**: `discord://aM3pycGV2e_niF2HbriNMxlPG_8HDFJFkIqX0cwGmcDPZrYtVkAqdcLYuxSSlDRwzABC@1579999080132911227`
+- **Beszel Format**: `discord://[REDACTED]@1579999080132911227`
 
 ### Database Configuration
 - **Location**: `/home/fleet/beszel_data/data.db` on K53

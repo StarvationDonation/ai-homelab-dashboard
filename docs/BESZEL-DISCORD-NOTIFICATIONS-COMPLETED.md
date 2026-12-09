@@ -11,7 +11,7 @@ Successfully configured Beszel's built-in Discord notifications to send alerts t
 - **Webhook Details**:
   - Webhook ID: `1579999080132911227`
   - Webhook URL: `https://discord.com/api/webhooks/1579999080132911227/aM3pycGV2e_niF2HbriNMxlPG_8HDFJFkIqX0cwGmcDPZrYtVkAqdcLYuxSSlDRwzABC`
-  - Beszel format: `discord://aM3pycGV2e_niF2HbriNMxlPG_8HDFJFkIqX0cwGmcDPZrYtVkAqdcLYuxSSlDRwzABC@1579999080132911227`
+  - Beszel format: `discord://[REDACTED]@1579999080132911227`
 
 ### 2. Beszel Database Configuration
 - **Location**: `/home/fleet/beszel_data/data.db` on K53
@@ -21,7 +21,7 @@ Successfully configured Beszel's built-in Discord notifications to send alerts t
 - **Command Used**:
   ```sql
   UPDATE user_settings 
-  SET settings = json_set(settings, '$.discord', 'discord://aM3pycGV2e_niF2HbriNMxlPG_8HDFJFkIqX0cwGmcDPZrYtVkAqdcLYuxSSlDRwzABC@1579999080132911227') 
+  SET settings = json_set(settings, '$.discord', 'discord://[REDACTED]@1579999080132911227') 
   WHERE user = 'pa109gld1utpuhf';
   ```
 
